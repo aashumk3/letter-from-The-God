@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>A Game For You ❤️</title>
+
+<style>
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:0;
+overflow:hidden;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+width:420px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+button{
+padding:12px 22px;
+border:none;
+border-radius:10px;
+background:#ff4d6d;
+color:white;
+font-size:16px;
+margin:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff1e4d;
+}
+
+.heart{
+position:absolute;
+font-size:20px;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+}
+</style>
+
+<script>
+
+function level1(){
+document.getElementById("game").innerHTML=`
+<h2>Level 1 ❤️</h2>
+<p>Who is the most special girl?</p>
+<button onclick="level2()">You</button>
+<button onclick="level2()">Obviously You</button>
+`;
+}
+
+function level2(){
+document.getElementById("game").innerHTML=`
+<h2>Level 2 ❤️</h2>
+<p>Unscramble this word</p>
+<h1>V O L E</h1>
+<button onclick="final()">LOVE</button>
+`;
+}
+
+function final(){
+document.getElementById("game").innerHTML=`
+<h2>🎁 Your Gift</h2>
+
+<p>
+I made this small game just for you.<br><br>
+
+Because there is something I wanted to tell you...<br><br>
+
+Every moment with you feels special.<br>
+Your smile makes my day brighter.<br><br>
+
+<b>I really like you ❤️</b><br><br>
+
+Will you be my girlfriend?
+</p>
+
+<button onclick="yes()">YES ❤️</button>
+<button onclick="yes()">YES obviously 😄</button>
+`;
+}
+
+function yes(){
+document.getElementById("game").innerHTML=`
+<h1>❤️</h1>
+<p>You just made me the happiest person today.</p>
+`;
+}
+
+function hearts(){
+for(let i=0;i<25;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(heart);
+}
+}
+
+window.onload=hearts;
+
+</script>
+</head>
+
+<body>
+
+<div class="card" id="game">
+<h1>Hello ❤️</h1>
+<p>Complete this small game to unlock your surprise 🎁</p>
+<button onclick="level1()">Start Game</button>
+</div>
+
+</body>
+</html>
