@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>A Little Game For You ❤️</title>
+
+<style>
+
+body{
+font-family: Arial;
+text-align:center;
+background: linear-gradient(120deg,#ff758c,#ff7eb3);
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#333;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+width:420px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+button{
+padding:12px 22px;
+font-size:16px;
+border:none;
+border-radius:10px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+margin:10px;
+}
+
+button:hover{
+background:#ff1e4d;
+}
+
+h1{
+color:#ff4d6d;
+}
+
+</style>
+
+<script>
+
+function level1(){
+
+document.getElementById("game").innerHTML = `
+
+<h1>Level 1 ❤️</h1>
+
+<p>Who is the cutest girl?</p>
+
+<button onclick="level2()">You</button>
+<button onclick="level2()">Definitely You</button>
+
+`;
+
+}
+
+function level2(){
+
+document.getElementById("game").innerHTML = `
+
+<h1>Level 2 ❤️</h1>
+
+<p>Find the right word</p>
+
+<h2>L O V E</h2>
+
+<button onclick="level3()">LOVE</button>
+
+`;
+
+}
+
+function level3(){
+
+document.getElementById("game").innerHTML = `
+
+<h1>Level 3 ❤️</h1>
+
+<p>One last step...</p>
+
+<button onclick="final()">Open Your Gift 🎁</button>
+
+`;
+
+}
+
+function final(){
+
+document.getElementById("game").innerHTML = `
+
+<h1>Your Gift 🎁</h1>
+
+<p>
+
+I made this small game just for you.<br><br>
+
+Because there is something important I want to say...<br><br>
+
+Every time I see you, my day becomes better.<br>
+
+Your smile makes everything brighter.<br><br>
+
+And honestly...<br><br>
+
+<b>I think I have fallen for you ❤️</b><br><br>
+
+Will you be my girlfriend?
+
+</p>
+
+<button>YES ❤️</button>
+<button>YES of course 😄</button>
+
+`;
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card" id="game">
+
+<h1>Hello ❤️</h1>
+
+<p>
+
+I made a small game for you.<br>
+Complete it to unlock your surprise 🎁
+
+</p>
+
+<button onclick="level1()">Start Game</button>
+
+</div>
+
+</body>
+
+</html>
